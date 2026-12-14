@@ -1,6 +1,6 @@
 
-@font-face{font-family:"Archivo";src:url(assets/fonts/archivo.woff2) format("woff2");font-display:swap;font-weight:100 900;font-stretch:62% 125%}
-@font-face{font-family:"Hanken";src:url(assets/fonts/hanken.woff2) format("woff2");font-display:swap;font-weight:100 900}
+@font-face{font-family:"Archivo";src:url(archivo.woff2) format("woff2");font-display:swap;font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:"Hanken";src:url(hanken.woff2) format("woff2");font-display:swap;font-weight:100 900}
 :root{--navy:#1a2d5a;--ink:#0f1b3a;--orange:#e8722a;--paper:#f4f6fa;--shelf:#dde3f0;--soft:#56627f;--deep:#13224a;--mist:#c9d3ea;--ice:#dfe6f7;--line:#c9d1e3}
 *{box-sizing:border-box;margin:0}
 body{font-family:"Hanken",system-ui,sans-serif;color:var(--navy);background:var(--paper);-webkit-font-smoothing:antialiased}
